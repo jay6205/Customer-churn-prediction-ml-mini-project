@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+scikit-learn==1.6.1
+lightgbm
+pandas
+xgboost
+pydantic
+python-multipart
+numpy
